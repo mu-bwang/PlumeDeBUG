@@ -1,0 +1,23 @@
+# Large data files
+*.zip
+*.pkl
+dataset/
+
+# Model weights (too large for GitHub)
+trained_model/
+*.pt
+*.pth
+
+# Generated database
+Aggregated_bubble_data/aggregated_results.db
+
+# MATLAB compiled
+*.asv
+*.mex*
+
+# Claude internal
+.claude/
+
+# OS
+Thumbs.db
+.DS_Store
